@@ -1,0 +1,6 @@
+{
+  "name": "DORÉA — Accessoires",
+  "description": "Minimal luxury Algerian jewelry & accessories storefront with 58-wilaya Cash on Delivery guest checkout and protected admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

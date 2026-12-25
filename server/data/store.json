@@ -1,0 +1,992 @@
+{
+  "admin": {
+    "email": "admin@dorea.dz",
+    "passwordSalt": "18023a14901a78fd3c525956f7897e5c",
+    "passwordHash": "2e49b5622eed60fce6e8912bb0bc3bd573c9b30f9e9c406651ff587e061e557d90e12cf7cacce337c2c113d9d610d3686fba5d7dc367108524cc9e72b64f4fd3",
+    "createdAt": "2026-12-25T14:12:57.072Z"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name_ar": "عقود وقلادات",
+      "name_fr": "Colliers",
+      "name_en": "Necklaces",
+      "slug": "necklaces",
+      "image": "/src/assets/images/cat_necklaces_1798134978701.jpg"
+    },
+    {
+      "id": 2,
+      "name_ar": "خواتم",
+      "name_fr": "Bagues",
+      "name_en": "Rings",
+      "slug": "rings",
+      "image": "/src/assets/images/cat_rings_1798134981253.jpg"
+    },
+    {
+      "id": 3,
+      "name_ar": "أساور",
+      "name_fr": "Bracelets",
+      "name_en": "Bracelets",
+      "slug": "bracelets",
+      "image": "/src/assets/images/cat_bracelets_1798134980214.jpg"
+    },
+    {
+      "id": 4,
+      "name_ar": "أقراط",
+      "name_fr": "Boucles d'oreilles",
+      "name_en": "Earrings",
+      "slug": "earrings",
+      "image": "/src/assets/images/cat_earrings_1798134980847.jpg"
+    },
+    {
+      "id": 5,
+      "name_ar": "علب هدايا",
+      "name_fr": "Coffrets Cadeaux",
+      "name_en": "Gift Boxes",
+      "slug": "gift-boxes",
+      "image": "/src/assets/images/cat_gift_boxes_1798134980841.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Pendentif Nacre d’Alger",
+      "name_ar": "قلادة صدف الجزائر",
+      "slug": "pendentif-nacre-dalger",
+      "description": "Un pendentif minimaliste en nacre irisée serti clos dans un contour doré satiné. Livré dans son écrin velours bordeaux signature DORÉA.",
+      "description_ar": "قلادة أنيقة من عرق اللؤلؤ الطبيعي بإطار ذهبي مطفي فاخر. تأتي داخل علبة مخملية عنابية فاخرة من دوريا.",
+      "price": 2000,
+      "stock": 3,
+      "variants_json": {
+        "colors": [
+          "Or Champagne",
+          "Perle Ivoire"
+        ],
+        "sizes": [
+          "42 cm",
+          "46 cm"
+        ],
+        "materials": [
+          "Plaqué Or 18K"
+        ]
+      },
+      "is_active": true,
+      "is_featured": true,
+      "images": [
+        {
+          "id": 18,
+          "product_id": 2,
+          "image_path": "/src/assets/images/cat_necklaces_1798134978701.jpg",
+          "is_primary": true
+        },
+        {
+          "id": 19,
+          "product_id": 2,
+          "image_path": "/src/assets/images/hero_dorea_editorial_1798134979662.jpg",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category_id": 2,
+      "name": "Chevalière Lumière Mat",
+      "name_ar": "خاتم سينييت مطفي",
+      "slug": "chevaliere-lumiere-mat",
+      "description": "Bague chevalière sculpturale au fini brossé doux. Lignes architecturales équilibrées, idéale portée seule ou accumulée.",
+      "description_ar": "خاتم سينييت بتصميم معماري هادئ وتشطيب ذهبي مطفي ناعم. مثالي للارتداء بمفرده أو مع خواتم أخرى.",
+      "price": 2900,
+      "stock": 14,
+      "variants_json": {
+        "colors": [
+          "Or Champagne"
+        ],
+        "sizes": [
+          "50",
+          "52",
+          "54",
+          "56"
+        ],
+        "materials": [
+          "Acier Inoxydable Doré 18K"
+        ]
+      },
+      "is_active": true,
+      "is_featured": true,
+      "images": [
+        {
+          "id": 5,
+          "product_id": 3,
+          "image_path": "/src/assets/images/cat_rings_1798134981253.jpg",
+          "is_primary": true,
+          "focal_point": "50% 48%"
+        },
+        {
+          "id": 6,
+          "product_id": 3,
+          "image_path": "/src/assets/images/hero_dorea_editorial_1798134979662.jpg",
+          "is_primary": false,
+          "focal_point": "56% 52%"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category_id": 2,
+      "name": "Trio Bagues Épure",
+      "name_ar": "مجموعة خواتم إيبور",
+      "slug": "trio-bagues-epure",
+      "description": "Coffret composé de trois bagues complémentaires : anneau torsadé, chevalière ovale et solitaire perle d’eau douce.",
+      "description_ar": "مجموعة من ثلاث خواتم متناسقة: خاتم مجدول، خاتم سينييت بيضاوي، وخاتم بلؤلؤة مياه عذبة طبيعية.",
+      "price": 5400,
+      "stock": 2,
+      "variants_json": {
+        "colors": [
+          "Or Champagne"
+        ],
+        "sizes": [
+          "52",
+          "54",
+          "56"
+        ],
+        "materials": [
+          "Plaqué Or 18K & Perle"
+        ]
+      },
+      "is_active": true,
+      "is_featured": false,
+      "images": [
+        {
+          "id": 7,
+          "product_id": 4,
+          "image_path": "/src/assets/images/cat_rings_1798134981253.jpg",
+          "is_primary": true,
+          "focal_point": "40% 50%"
+        },
+        {
+          "id": 8,
+          "product_id": 4,
+          "image_path": "/src/assets/images/cat_gift_boxes_1798134980841.jpg",
+          "is_primary": false,
+          "focal_point": "48% 55%"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category_id": 3,
+      "name": "Jonc Sculpté Aura",
+      "name_ar": "سوار أورا المنحوت",
+      "slug": "jonc-sculpte-aura",
+      "description": "Bracelet manchette ouvert aux courbes organiques polies miroir. Ajustable délicatement au poignet pour un confort absolu.",
+      "description_ar": "سوار مفتوح منحوت بمنحنيات ناعمة ولمعان مصقول كالمرآة. قابل للتعديل بلطف ليناسب المعصم براحة تامة.",
+      "price": 4600,
+      "stock": 11,
+      "variants_json": {
+        "colors": [
+          "Or Champagne",
+          "Argent Satiné"
+        ],
+        "sizes": [
+          "S/M Ajustable",
+          "M/L Ajustable"
+        ],
+        "materials": [
+          "Acier Inoxydable 316L"
+        ]
+      },
+      "is_active": true,
+      "is_featured": true,
+      "images": [
+        {
+          "id": 9,
+          "product_id": 5,
+          "image_path": "/src/assets/images/cat_bracelets_1798134980214.jpg",
+          "is_primary": true,
+          "focal_point": "38% 50%"
+        },
+        {
+          "id": 10,
+          "product_id": 5,
+          "image_path": "/src/assets/images/cat_gift_boxes_1798134980841.jpg",
+          "is_primary": false,
+          "focal_point": "50% 50%"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category_id": 3,
+      "name": "Chaîne Poignet Finesse",
+      "name_ar": "سلسلة معصم ناعمة",
+      "slug": "chaine-poignet-finesse",
+      "description": "Bracelet maille fine aérienne muni d’une chaîne d’extension. Un classique intemporel pensé pour être superposé.",
+      "description_ar": "سوار بسلسلة ذهبية ناعمة مزود بحلقة توسعة مرنة. قطعة كلاسيكية خالدة مثالية للتنسيق مع الساعة.",
+      "price": 2600,
+      "stock": 22,
+      "variants_json": {
+        "colors": [
+          "Or Champagne"
+        ],
+        "sizes": [
+          "16-19 cm"
+        ],
+        "materials": [
+          "Acier Doré 18K"
+        ]
+      },
+      "is_active": true,
+      "is_featured": false,
+      "images": [
+        {
+          "id": 11,
+          "product_id": 6,
+          "image_path": "/src/assets/images/cat_bracelets_1798134980214.jpg",
+          "is_primary": true,
+          "focal_point": "68% 58%"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category_id": 4,
+      "name": "Créoles Martelées Céleste",
+      "name_ar": "أقراط سيليست المطروقة",
+      "slug": "creoles-martelees-celeste",
+      "description": "Créoles architecturales légères au fini martelé à la main qui capte subtilement la lumière. Fermoir à charnière sécurisé.",
+      "description_ar": "أقراط دائرية خفيفة بتصميم معماري مطروق يدوياً يعكس الضوء برقة. قفل محكم وآمن للارتداء الطويل.",
+      "price": 3400,
+      "stock": 15,
+      "variants_json": {
+        "colors": [
+          "Or Champagne"
+        ],
+        "sizes": [
+          "20 mm",
+          "26 mm"
+        ],
+        "materials": [
+          "Plaqué Or 18K Hypoallergénique"
+        ]
+      },
+      "is_active": true,
+      "is_featured": true,
+      "images": [
+        {
+          "id": 12,
+          "product_id": 7,
+          "image_path": "/src/assets/images/cat_earrings_1798134980847.jpg",
+          "is_primary": true,
+          "focal_point": "36% 52%"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category_id": 4,
+      "name": "Pendantes Perle d’Eau Douce",
+      "name_ar": "أقراط اللؤلؤ المتدلية",
+      "slug": "pendantes-perle-eau-douce",
+      "description": "Fines chaînes dorées terminées par deux perles naturelles d’eau douce sélectionnées pour leur lustre nacré.",
+      "description_ar": "سلاسل ذهبية رفيعة تنتهي بلؤلؤتي مياه عذبة طبيعيتين مختارتين بعناية لبريقهما اللؤلؤي الهادئ.",
+      "price": 3600,
+      "stock": 2,
+      "variants_json": {
+        "colors": [
+          "Or & Perle Ivoire"
+        ],
+        "sizes": [
+          "Longueur 38 mm"
+        ],
+        "materials": [
+          "Perle Naturelle & Acier 316L"
+        ]
+      },
+      "is_active": true,
+      "is_featured": false,
+      "images": [
+        {
+          "id": 13,
+          "product_id": 8,
+          "image_path": "/src/assets/images/cat_earrings_1798134980847.jpg",
+          "is_primary": true,
+          "focal_point": "65% 55%"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category_id": 5,
+      "name": "Coffret Velours Signature",
+      "name_ar": "علبة الهدايا المخملية الفاخرة",
+      "slug": "coffret-velours-signature",
+      "description": "Notre écrin cadeau emblématique en velours bordeaux profond avec ruban satin champagne. Inclut le collier anneau Éternité et une carte manuscrite.",
+      "description_ar": "علبة الهدايا الأيقونية من المخمل العنابي الفاخر بشريط ستان شامبانيا، تشمل عقد الخاتم الأبدي وبطاقة إهداء خاصة.",
+      "price": 6900,
+      "stock": 9,
+      "variants_json": {
+        "colors": [
+          "Bordeaux Velours",
+          "Ivoire Satin"
+        ],
+        "sizes": [
+          "Coffret Complet"
+        ],
+        "materials": [
+          "Velours & Plaqué Or 18K"
+        ]
+      },
+      "is_active": false,
+      "is_featured": true,
+      "images": [
+        {
+          "id": 14,
+          "product_id": 9,
+          "image_path": "/src/assets/images/cat_gift_boxes_1798134980841.jpg",
+          "is_primary": true,
+          "focal_point": "50% 50%"
+        },
+        {
+          "id": 15,
+          "product_id": 9,
+          "image_path": "/src/assets/images/hero_dorea_editorial_1798134979662.jpg",
+          "is_primary": false,
+          "focal_point": "55% 48%"
+        }
+      ]
+    }
+  ],
+  "shippingRates": [
+    {
+      "id": 1,
+      "wilaya_code": "01",
+      "wilaya_name": "Adrar",
+      "wilaya_name_ar": "أدرار",
+      "home_price": 1200,
+      "desk_price": 800
+    },
+    {
+      "id": 2,
+      "wilaya_code": "02",
+      "wilaya_name": "Chlef",
+      "wilaya_name_ar": "الشلف",
+      "home_price": 700,
+      "desk_price": 450
+    },
+    {
+      "id": 3,
+      "wilaya_code": "03",
+      "wilaya_name": "Laghouat",
+      "wilaya_name_ar": "الأغواط",
+      "home_price": 950,
+      "desk_price": 600
+    },
+    {
+      "id": 4,
+      "wilaya_code": "04",
+      "wilaya_name": "Oum El Bouaghi",
+      "wilaya_name_ar": "أم البواقي",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 5,
+      "wilaya_code": "05",
+      "wilaya_name": "Batna",
+      "wilaya_name_ar": "باتنة",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 6,
+      "wilaya_code": "06",
+      "wilaya_name": "Béjaïa",
+      "wilaya_name_ar": "بجاية",
+      "home_price": 700,
+      "desk_price": 450
+    },
+    {
+      "id": 7,
+      "wilaya_code": "07",
+      "wilaya_name": "Biskra",
+      "wilaya_name_ar": "بسكرة",
+      "home_price": 850,
+      "desk_price": 550
+    },
+    {
+      "id": 8,
+      "wilaya_code": "08",
+      "wilaya_name": "Béchar",
+      "wilaya_name_ar": "بشار",
+      "home_price": 1100,
+      "desk_price": 750
+    },
+    {
+      "id": 9,
+      "wilaya_code": "09",
+      "wilaya_name": "Blida",
+      "wilaya_name_ar": "البليدة",
+      "home_price": 500,
+      "desk_price": 350
+    },
+    {
+      "id": 10,
+      "wilaya_code": "10",
+      "wilaya_name": "Bouira",
+      "wilaya_name_ar": "البويرة",
+      "home_price": 650,
+      "desk_price": 400
+    },
+    {
+      "id": 11,
+      "wilaya_code": "11",
+      "wilaya_name": "Tamanrasset",
+      "wilaya_name_ar": "تمنراست",
+      "home_price": 1500,
+      "desk_price": 1000
+    },
+    {
+      "id": 12,
+      "wilaya_code": "12",
+      "wilaya_name": "Tébessa",
+      "wilaya_name_ar": "تبسة",
+      "home_price": 850,
+      "desk_price": 550
+    },
+    {
+      "id": 13,
+      "wilaya_code": "13",
+      "wilaya_name": "Tlemcen",
+      "wilaya_name_ar": "تلمسان",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 14,
+      "wilaya_code": "14",
+      "wilaya_name": "Tiaret",
+      "wilaya_name_ar": "تيارت",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 15,
+      "wilaya_code": "15",
+      "wilaya_name": "Tizi Ouzou",
+      "wilaya_name_ar": "تيزي وزو",
+      "home_price": 650,
+      "desk_price": 400
+    },
+    {
+      "id": 16,
+      "wilaya_code": "16",
+      "wilaya_name": "Alger",
+      "wilaya_name_ar": "الجزائر",
+      "home_price": 400,
+      "desk_price": 250
+    },
+    {
+      "id": 17,
+      "wilaya_code": "17",
+      "wilaya_name": "Djelfa",
+      "wilaya_name_ar": "الجلفة",
+      "home_price": 850,
+      "desk_price": 550
+    },
+    {
+      "id": 18,
+      "wilaya_code": "18",
+      "wilaya_name": "Jijel",
+      "wilaya_name_ar": "جيجل",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 19,
+      "wilaya_code": "19",
+      "wilaya_name": "Sétif",
+      "wilaya_name_ar": "سطيف",
+      "home_price": 700,
+      "desk_price": 450
+    },
+    {
+      "id": 20,
+      "wilaya_code": "20",
+      "wilaya_name": "Saïda",
+      "wilaya_name_ar": "سعيدة",
+      "home_price": 850,
+      "desk_price": 550
+    },
+    {
+      "id": 21,
+      "wilaya_code": "21",
+      "wilaya_name": "Skikda",
+      "wilaya_name_ar": "سكيكدة",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 22,
+      "wilaya_code": "22",
+      "wilaya_name": "Sidi Bel Abbès",
+      "wilaya_name_ar": "سيدي بلعباس",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 23,
+      "wilaya_code": "23",
+      "wilaya_name": "Annaba",
+      "wilaya_name_ar": "عنابة",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 24,
+      "wilaya_code": "24",
+      "wilaya_name": "Guelma",
+      "wilaya_name_ar": "قالمة",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 25,
+      "wilaya_code": "25",
+      "wilaya_name": "Constantine",
+      "wilaya_name_ar": "قسنطينة",
+      "home_price": 700,
+      "desk_price": 450
+    },
+    {
+      "id": 26,
+      "wilaya_code": "26",
+      "wilaya_name": "Médéa",
+      "wilaya_name_ar": "المدية",
+      "home_price": 600,
+      "desk_price": 400
+    },
+    {
+      "id": 27,
+      "wilaya_code": "27",
+      "wilaya_name": "Mostaganem",
+      "wilaya_name_ar": "مستغانم",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 28,
+      "wilaya_code": "28",
+      "wilaya_name": "M'Sila",
+      "wilaya_name_ar": "المسيلة",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 29,
+      "wilaya_code": "29",
+      "wilaya_name": "Mascara",
+      "wilaya_name_ar": "معسكر",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 30,
+      "wilaya_code": "30",
+      "wilaya_name": "Ouargla",
+      "wilaya_name_ar": "ورقلة",
+      "home_price": 1000,
+      "desk_price": 650
+    },
+    {
+      "id": 31,
+      "wilaya_code": "31",
+      "wilaya_name": "Oran",
+      "wilaya_name_ar": "وهران",
+      "home_price": 700,
+      "desk_price": 450
+    },
+    {
+      "id": 32,
+      "wilaya_code": "32",
+      "wilaya_name": "El Bayadh",
+      "wilaya_name_ar": "البيض",
+      "home_price": 1000,
+      "desk_price": 650
+    },
+    {
+      "id": 33,
+      "wilaya_code": "33",
+      "wilaya_name": "Illizi",
+      "wilaya_name_ar": "إليزي",
+      "home_price": 1600,
+      "desk_price": 1100
+    },
+    {
+      "id": 34,
+      "wilaya_code": "34",
+      "wilaya_name": "Bordj Bou Arréridj",
+      "wilaya_name_ar": "برج بوعريريج",
+      "home_price": 700,
+      "desk_price": 450
+    },
+    {
+      "id": 35,
+      "wilaya_code": "35",
+      "wilaya_name": "Boumerdès",
+      "wilaya_name_ar": "بومرداس",
+      "home_price": 500,
+      "desk_price": 350
+    },
+    {
+      "id": 36,
+      "wilaya_code": "36",
+      "wilaya_name": "El Tarf",
+      "wilaya_name_ar": "الطارف",
+      "home_price": 850,
+      "desk_price": 550
+    },
+    {
+      "id": 37,
+      "wilaya_code": "37",
+      "wilaya_name": "Tindouf",
+      "wilaya_name_ar": "تندوف",
+      "home_price": 1500,
+      "desk_price": 1050
+    },
+    {
+      "id": 38,
+      "wilaya_code": "38",
+      "wilaya_name": "Tissemsilt",
+      "wilaya_name_ar": "تيسمسيلت",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 39,
+      "wilaya_code": "39",
+      "wilaya_name": "El Oued",
+      "wilaya_name_ar": "الوادي",
+      "home_price": 950,
+      "desk_price": 600
+    },
+    {
+      "id": 40,
+      "wilaya_code": "40",
+      "wilaya_name": "Khenchela",
+      "wilaya_name_ar": "خنشلة",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 41,
+      "wilaya_code": "41",
+      "wilaya_name": "Souk Ahras",
+      "wilaya_name_ar": "سوق أهراس",
+      "home_price": 850,
+      "desk_price": 550
+    },
+    {
+      "id": 42,
+      "wilaya_code": "42",
+      "wilaya_name": "Tipaza",
+      "wilaya_name_ar": "تيبازة",
+      "home_price": 500,
+      "desk_price": 350
+    },
+    {
+      "id": 43,
+      "wilaya_code": "43",
+      "wilaya_name": "Mila",
+      "wilaya_name_ar": "ميلة",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 44,
+      "wilaya_code": "44",
+      "wilaya_name": "Aïn Defla",
+      "wilaya_name_ar": "عين الدفلى",
+      "home_price": 650,
+      "desk_price": 400
+    },
+    {
+      "id": 45,
+      "wilaya_code": "45",
+      "wilaya_name": "Naâma",
+      "wilaya_name_ar": "النعامة",
+      "home_price": 1000,
+      "desk_price": 650
+    },
+    {
+      "id": 46,
+      "wilaya_code": "46",
+      "wilaya_name": "Aïn Témouchent",
+      "wilaya_name_ar": "عين تموشنت",
+      "home_price": 800,
+      "desk_price": 500
+    },
+    {
+      "id": 47,
+      "wilaya_code": "47",
+      "wilaya_name": "Ghardaïa",
+      "wilaya_name_ar": "غرداية",
+      "home_price": 950,
+      "desk_price": 600
+    },
+    {
+      "id": 48,
+      "wilaya_code": "48",
+      "wilaya_name": "Relizane",
+      "wilaya_name_ar": "غليزان",
+      "home_price": 750,
+      "desk_price": 450
+    },
+    {
+      "id": 49,
+      "wilaya_code": "49",
+      "wilaya_name": "Timimoun",
+      "wilaya_name_ar": "تيميمون",
+      "home_price": 1250,
+      "desk_price": 850
+    },
+    {
+      "id": 50,
+      "wilaya_code": "50",
+      "wilaya_name": "Bordj Badji Mokhtar",
+      "wilaya_name_ar": "برج باجي مختار",
+      "home_price": 1600,
+      "desk_price": 1100
+    },
+    {
+      "id": 51,
+      "wilaya_code": "51",
+      "wilaya_name": "Ouled Djellal",
+      "wilaya_name_ar": "أولاد جلال",
+      "home_price": 900,
+      "desk_price": 600
+    },
+    {
+      "id": 52,
+      "wilaya_code": "52",
+      "wilaya_name": "Béni Abbès",
+      "wilaya_name_ar": "بني عباس",
+      "home_price": 1200,
+      "desk_price": 800
+    },
+    {
+      "id": 53,
+      "wilaya_code": "53",
+      "wilaya_name": "In Salah",
+      "wilaya_name_ar": "عين صالح",
+      "home_price": 1450,
+      "desk_price": 950
+    },
+    {
+      "id": 54,
+      "wilaya_code": "54",
+      "wilaya_name": "In Guezzam",
+      "wilaya_name_ar": "عين قزام",
+      "home_price": 1650,
+      "desk_price": 1150
+    },
+    {
+      "id": 55,
+      "wilaya_code": "55",
+      "wilaya_name": "Touggourt",
+      "wilaya_name_ar": "تقرت",
+      "home_price": 950,
+      "desk_price": 600
+    },
+    {
+      "id": 56,
+      "wilaya_code": "56",
+      "wilaya_name": "Djanet",
+      "wilaya_name_ar": "جانت",
+      "home_price": 1650,
+      "desk_price": 1150
+    },
+    {
+      "id": 57,
+      "wilaya_code": "57",
+      "wilaya_name": "El M'Ghair",
+      "wilaya_name_ar": "المغير",
+      "home_price": 950,
+      "desk_price": 600
+    },
+    {
+      "id": 58,
+      "wilaya_code": "58",
+      "wilaya_name": "El Meniaa",
+      "wilaya_name_ar": "المنيعة",
+      "home_price": 1150,
+      "desk_price": 750
+    }
+  ],
+  "orders": [
+    {
+      "id": 5,
+      "reference": "DOR-20261225-6108",
+      "customer_name": "Benachi Abdelouaheb",
+      "phone": "0553120173",
+      "wilaya_code": "16",
+      "wilaya": "Alger",
+      "commune": "belouzdad",
+      "address": "ruesse",
+      "delivery_type": "home",
+      "notes": "...",
+      "subtotal": 7400,
+      "shipping_cost": 400,
+      "total_amount": 7800,
+      "status": "Confirmed",
+      "created_at": "2026-12-25T14:56:16.869Z",
+      "items": [
+        {
+          "id": 6,
+          "order_id": 5,
+          "product_id": 2,
+          "product_name": "Pendentif Nacre d’Alger",
+          "variant": "Or Champagne / 42 cm",
+          "quantity": 1,
+          "unit_price": 2000
+        },
+        {
+          "id": 7,
+          "order_id": 5,
+          "product_id": 4,
+          "product_name": "Trio Bagues Épure",
+          "variant": "Or Champagne / 52",
+          "quantity": 1,
+          "unit_price": 5400
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "reference": "DOR-20261224-6158",
+      "customer_name": "Salma Boudiaf",
+      "phone": "0550987654",
+      "wilaya_code": "31",
+      "wilaya": "Oran",
+      "commune": "Es Senia",
+      "address": "Stop-Desk Pickup",
+      "delivery_type": "desk",
+      "notes": "",
+      "subtotal": 4200,
+      "shipping_cost": 450,
+      "total_amount": 4650,
+      "status": "Delivered",
+      "created_at": "2026-12-24T18:01:24.989Z",
+      "items": [
+        {
+          "id": 5,
+          "order_id": 4,
+          "product_id": 1,
+          "product_name": "Collier Médaillon Solaire",
+          "variant": "Or Champagne / 45 cm / Acier Inoxydable 316L",
+          "quantity": 1,
+          "unit_price": 4200
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "reference": "DOR-20261223-1041",
+      "customer_name": "Amira Khelifi",
+      "phone": "0552841930",
+      "wilaya_code": "16",
+      "wilaya": "Alger",
+      "commune": "Hydra",
+      "address": "Cité des Crêtes, Bâtiment B",
+      "delivery_type": "home",
+      "notes": "Appeler 30 min avant livraison",
+      "subtotal": 6900,
+      "shipping_cost": 400,
+      "total_amount": 7300,
+      "status": "Cancelled",
+      "created_at": "2026-12-23T14:22:00.000Z",
+      "items": [
+        {
+          "id": 1,
+          "order_id": 1,
+          "product_id": 9,
+          "product_name": "Coffret Velours Signature",
+          "variant": "Bordeaux Velours / Coffret Complet",
+          "quantity": 1,
+          "unit_price": 6900
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "reference": "DOR-20261224-1042",
+      "customer_name": "Meriem Benyahia",
+      "phone": "0661304921",
+      "wilaya_code": "31",
+      "wilaya": "Oran",
+      "commune": "Bir El Djir",
+      "address": "Bureau Stop-Desk Millénium",
+      "delivery_type": "desk",
+      "notes": "",
+      "subtotal": 7600,
+      "shipping_cost": 450,
+      "total_amount": 8050,
+      "status": "Pending",
+      "created_at": "2026-12-24T08:15:00.000Z",
+      "items": [
+        {
+          "id": 2,
+          "order_id": 2,
+          "product_id": 1,
+          "product_name": "Collier Médaillon Solaire",
+          "variant": "Or Champagne / 45 cm",
+          "quantity": 1,
+          "unit_price": 4200
+        },
+        {
+          "id": 3,
+          "order_id": 2,
+          "product_id": 7,
+          "product_name": "Créoles Martelées Céleste",
+          "variant": "Or Champagne / 20 mm",
+          "quantity": 1,
+          "unit_price": 3400
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "reference": "DOR-20261222-1040",
+      "customer_name": "Yasmine Mansouri",
+      "phone": "0770558294",
+      "wilaya_code": "25",
+      "wilaya": "Constantine",
+      "commune": "El Khroub",
+      "address": "Résidence Les Pins, Apt 12",
+      "delivery_type": "home",
+      "notes": "Cadeau d’anniversaire",
+      "subtotal": 4600,
+      "shipping_cost": 700,
+      "total_amount": 5300,
+      "status": "Shipped",
+      "created_at": "2026-12-22T11:45:00.000Z",
+      "items": [
+        {
+          "id": 4,
+          "order_id": 3,
+          "product_id": 5,
+          "product_name": "Jonc Sculpté Aura",
+          "variant": "Or Champagne / S/M Ajustable",
+          "quantity": 1,
+          "unit_price": 4600
+        }
+      ]
+    }
+  ],
+  "counters": {
+    "productId": 10,
+    "imageId": 20,
+    "orderId": 6,
+    "orderItemId": 8
+  }
+}
