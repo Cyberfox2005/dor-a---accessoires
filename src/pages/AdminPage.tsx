@@ -142,29 +142,29 @@ export function AdminPage() {
       )}
 
       {/* KPI Strip */}
-      <div className="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-5">
+      <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-4 sm:p-5">
           <p className="text-xs text-[#6E6053] dark:text-[#B5A592]">{t.kpiRevenue}</p>
-          <p className="mt-2 text-xl sm:text-2xl font-semibold tabular-nums text-[#121011] dark:text-[#C8A252]">
+          <p className="mt-2 text-lg sm:text-2xl font-semibold tabular-nums text-[#121011] dark:text-[#C8A252]">
             {kpis ? formatDZD(kpis.totalRevenue, locale) : '—'}
           </p>
         </div>
-        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-5">
+        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-4 sm:p-5">
           <p className="text-xs text-[#6E6053] dark:text-[#B5A592]">{t.kpiNewOrders}</p>
-          <p className="mt-2 text-xl sm:text-2xl font-semibold tabular-nums text-[#121011] dark:text-[#FAF7F2]">
+          <p className="mt-2 text-lg sm:text-2xl font-semibold tabular-nums text-[#121011] dark:text-[#FAF7F2]">
             {kpis ? kpis.newOrders : '—'}
           </p>
         </div>
-        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-5">
+        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-4 sm:p-5">
           <p className="text-xs text-[#6E6053] dark:text-[#B5A592]">{t.kpiConfirmed}</p>
-          <p className="mt-2 text-xl sm:text-2xl font-semibold tabular-nums text-[#121011] dark:text-[#FAF7F2]">
+          <p className="mt-2 text-lg sm:text-2xl font-semibold tabular-nums text-[#121011] dark:text-[#FAF7F2]">
             {kpis ? kpis.confirmedOrders : '—'}
           </p>
         </div>
-        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-5">
+        <div className="bg-white dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A] p-4 sm:p-5">
           <p className="text-xs text-[#6E6053] dark:text-[#B5A592]">{t.kpiLowStock}</p>
           <p
-            className={`mt-2 text-xl sm:text-2xl font-semibold tabular-nums ${
+            className={`mt-2 text-lg sm:text-2xl font-semibold tabular-nums ${
               kpis && kpis.lowStockAlerts > 0
                 ? 'text-[#5B1A26] dark:text-[#E898A6]'
                 : 'text-[#121011] dark:text-[#FAF7F2]'

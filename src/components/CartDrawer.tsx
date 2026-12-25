@@ -43,7 +43,7 @@ export function CartDrawer() {
           dir === 'rtl' ? 'border-e' : 'border-s'
         } border-[#E5D8C3] dark:border-[#2F282A]`}
       >
-        <div className="flex items-center justify-between px-6 py-5 border-b border-[#E5D8C3] dark:border-[#2F282A]">
+        <div className="flex items-center justify-between px-4 sm:px-6 py-4 sm:py-5 border-b border-[#E5D8C3] dark:border-[#2F282A]">
           <h2
             className="text-xl font-semibold"
             style={{
@@ -63,7 +63,7 @@ export function CartDrawer() {
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto px-6 py-5">
+        <div className="flex-1 overflow-y-auto px-4 sm:px-6 py-5">
           {cart.length === 0 ? (
             <div className="flex h-full flex-col items-center justify-center text-center py-12">
               <p className="text-sm text-[#6E6053] dark:text-[#B5A592]">{t.emptyCart}</p>
@@ -82,7 +82,7 @@ export function CartDrawer() {
                   <Link
                     to={`/product/${item.slug}`}
                     onClick={() => setCartOpen(false)}
-                    className="h-20 w-24 shrink-0 overflow-hidden bg-[#F3EDE2] dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A]"
+                    className="h-20 w-20 sm:w-24 shrink-0 overflow-hidden bg-[#F3EDE2] dark:bg-[#1C1819] border border-[#E5D8C3] dark:border-[#2F282A]"
                   >
                     <LuxuryImage
                       src={item.image}
